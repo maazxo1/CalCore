@@ -88,7 +88,7 @@ Follow the instructions in that repository to install dependencies, download mod
 ### Step 2 — Clone this repository
 
 ```bash
-git clone https://github.com/maazxo1/calcore.git
+git clone https://github.com/maazxo1/CalCore.git
 cd calcore
 ```
 
@@ -268,7 +268,7 @@ classification_conf=0.60  # Classifier confidence threshold (default 0.60)
 - The server health check failed. Go to Settings and verify the server URL, then restart the server if needed.
 
 **RenderFlex overflow on older/smaller devices**
-- Report the issue at the [GitHub Issues](https://github.com/maazxo1/calcore/issues) page
+- Report the issue at the [GitHub Issues](https://github.com/maazxo1/CalCore/issues) page
 
 ---
 
