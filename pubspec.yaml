@@ -1,0 +1,53 @@
+name: calcore
+description: "A state-of-the-art Flutter nutrition app."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # iOS style icons
+  cupertino_icons: ^1.0.8
+
+  # Image picking & camera (stable compatible versions)
+  image_picker: ^1.2.1
+  camera: ^0.10.0+4
+
+  # HTTP requests to Python backend
+  http: ^1.6.0
+
+  # Animations
+  lottie: ^2.2.0
+  animated_text_kit: ^4.2.2
+  shimmer: ^3.0.0
+
+  # Charts / progress indicators
+  percent_indicator: ^4.2.2
+
+  # State management
+  provider: ^6.0.5
+
+  # Utilities
+  path_provider: ^2.0.14
+  flutter_svg: ^2.0.6
+  google_fonts: ^6.2.1
+  shared_preferences: ^2.3.5
+  intl: ^0.20.2
+  share_plus: ^10.1.4
+  fl_chart: ^0.69.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/animations/
