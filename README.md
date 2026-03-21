@@ -6,8 +6,6 @@
 
 *Snap a photo of your meal — get precise calories and macros in seconds.*
 
-![CalCore App](screenshots/1.jpeg)
-
 </div>
 
 ---
@@ -15,6 +13,25 @@
 ## Overview
 
 CalCore is a Flutter mobile app that analyses meals through photos using a local AI pipeline. Point your camera at any plate of food and the app returns a full nutritional breakdown — calories, protein, carbs, fat and fibre — per detected food item. Results are logged to a history with streak tracking, weekly charts, and a built-in TDEE calculator for personalised daily goals.
+
+---
+
+## Screenshots
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center"><img src="screenshots/1.jpeg" width="260"/></td>
+    <td align="center"><img src="screenshots/2.jpeg" width="260"/></td>
+    <td align="center"><img src="screenshots/3.jpeg" width="260"/></td>
+  </tr>
+  <tr>
+    <td align="center">Home &amp; Analysis</td>
+    <td align="center">Meal Results &amp; Logging</td>
+    <td align="center">Stats &amp; History</td>
+  </tr>
+</table>
+</div>
 
 ---
 
