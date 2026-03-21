@@ -18,25 +18,6 @@ CalCore is a Flutter mobile app that analyses meals through photos using a local
 
 ---
 
-## Screenshots
-
-<div align="center">
-<table>
-  <tr>
-    <td align="center"><img src="screenshots/1.jpeg" width="260"/></td>
-    <td align="center"><img src="screenshots/2.jpeg" width="260"/></td>
-    <td align="center"><img src="screenshots/3.jpeg" width="260"/></td>
-  </tr>
-  <tr>
-    <td align="center">Home & Analysis</td>
-    <td align="center">Meal Results & Logging</td>
-    <td align="center">Stats & History</td>
-  </tr>
-</table>
-</div>
-
----
-
 ## Features
 
 | Feature | Description |
@@ -191,4 +172,4 @@ flutter run -d chrome
 
 ## License
 
-MIT © 2025 maazxo1
+All rights reserved © 2025 maazxo1
